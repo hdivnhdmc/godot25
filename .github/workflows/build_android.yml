@@ -46,8 +46,6 @@ jobs:
           mkdir -p ~/.local/share/godot/export_templates/4.8.stable
           unzip -q Godot_v4.8-stable_export_templates.tpz -d /tmp/templates
           mv /tmp/templates/templates/* ~/.local/share/godot/export_templates/4.8.stable/
-          mkdir -p android/build
-          unzip -q ~/.local/share/godot/export_templates/4.8.stable/android_source.zip -d android/build
 
       - name: Generate Debug Keystore & Export APK
         run: |
