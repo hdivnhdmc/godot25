@@ -21,10 +21,12 @@ class FxnlLauncherPlugin(godot: Godot) : GodotPlugin(godot) {
 
     override fun getPluginName(): String = "FxnlLauncherPlugin"
 
-    override fun onMainNewIntent(intent: Intent?) {
-        super.onMainNewIntent(intent)
-        val data = intent?.data ?: return
-        if (data.scheme == "fxnl" && data.host == "auth") {
+    override fun onMainResume() {
+        super.onMainResume()
+        val intent = activity?.intent ?: return
+        val data = intent.data ?: return
+        if (initialized && data.scheme == "fxnl" && data.host == "auth") {
+            intent.data = null
             Thread {
                 authManager.handleRedirectCallback(data)
             }.start()
