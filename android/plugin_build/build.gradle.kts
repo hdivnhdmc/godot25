@@ -12,6 +12,12 @@ android {
         consumerProguardFiles("consumer-rules.pro")
     }
 
+    sourceSets {
+        getByName("main") {
+            java.srcDirs("../native/src/main/java")
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
