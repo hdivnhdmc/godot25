@@ -1,0 +1,12 @@
+[config]
+name="FxnlLauncherPlugin"
+binary_type="local"
+binary="fxnl-launcher-plugin-release.aar"
+
+[dependencies]
+remote=[
+    "androidx.security:security-crypto:1.1.0-alpha06",
+    "androidx.browser:browser:1.8.0",
+    "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1",
+    "com.squareup.okhttp3:okhttp:4.12.0"
+]

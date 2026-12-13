@@ -1,0 +1,51 @@
+{
+  "rules": [
+    {
+      "min_mc": "1.0",
+      "max_mc": "1.16.5",
+      "required_java": 8,
+      "notes": "Legacy Minecraft versions (1.0 - 1.16.5) require Java 8 (JRE 8)."
+    },
+    {
+      "min_mc": "1.17",
+      "max_mc": "1.17.1",
+      "required_java": 16,
+      "notes": "Minecraft 1.17.x requires Java 16 or Java 17."
+    },
+    {
+      "min_mc": "1.18",
+      "max_mc": "1.20.4",
+      "required_java": 17,
+      "notes": "Minecraft 1.18 through 1.20.4 require Java 17."
+    },
+    {
+      "min_mc": "1.20.5",
+      "max_mc": "99.99.99",
+      "required_java": 21,
+      "notes": "Minecraft 1.20.5 and newer (including 1.21.x) require Java 21."
+    }
+  ],
+  "recommended_runtimes": [
+    {
+      "id": "temurin-8-aarch64",
+      "name": "Eclipse Temurin JRE 8 (Android ARM64)",
+      "major_version": 8,
+      "arch": "arm64-v8a",
+      "source_url": "https://api.adoptium.net/v3/binary/latest/8/ga/linux/aarch64/jre/hotspot/normal/eclipse"
+    },
+    {
+      "id": "temurin-17-aarch64",
+      "name": "Eclipse Temurin JRE 17 (Android ARM64)",
+      "major_version": 17,
+      "arch": "arm64-v8a",
+      "source_url": "https://api.adoptium.net/v3/binary/latest/17/ga/linux/aarch64/jre/hotspot/normal/eclipse"
+    },
+    {
+      "id": "temurin-21-aarch64",
+      "name": "Eclipse Temurin JRE 21 (Android ARM64)",
+      "major_version": 21,
+      "arch": "arm64-v8a",
+      "source_url": "https://api.adoptium.net/v3/binary/latest/21/ga/linux/aarch64/jre/hotspot/normal/eclipse"
+    }
+  ]
+}

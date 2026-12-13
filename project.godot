@@ -1,0 +1,49 @@
+; Engine configuration file.
+; FXNL Minecraft Launcher — Godot 4.8 Mobile Project (Landscape)
+
+config_version=5
+
+[application]
+
+config/name="FXNL Minecraft Launcher"
+config/description="Premium Android Minecraft: Java Edition Launcher by Mohsen"
+config/version="1.0.0"
+run/main_scene="res://scenes/splash/splash_screen.tscn"
+config/features=PackedStringArray("4.8", "Mobile")
+config/icon="res://assets/icons/app_icon.png"
+
+[autoload]
+
+EventBus="*res://scripts/core/event_bus.gd"
+AppState="*res://scripts/core/app_state.gd"
+AndroidBridge="*res://scripts/core/android_bridge.gd"
+ErrorHandler="*res://scripts/core/error_handler.gd"
+SettingsManager="*res://scripts/managers/settings_manager.gd"
+DownloadManager="*res://scripts/managers/download_manager.gd"
+VersionManager="*res://scripts/managers/version_manager.gd"
+JavaRuntimeManager="*res://scripts/managers/java_runtime_manager.gd"
+AccountManager="*res://scripts/managers/account_manager.gd"
+ModManager="*res://scripts/managers/mod_manager.gd"
+PackManager="*res://scripts/managers/pack_manager.gd"
+FileManager="*res://scripts/managers/file_manager.gd"
+LaunchManager="*res://scripts/managers/launch_manager.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/mode=2
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+
+[gui]
+
+theme/custom="res://assets/themes/fxnl_dark_theme.tres"
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.0392157, 0.0470588, 0.0705882, 1)

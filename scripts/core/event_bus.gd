@@ -1,0 +1,21 @@
+extends Node
+## Global signal bus for decoupled communication across FXNL launcher modules.
+
+signal navigation_requested(section_id: String)
+signal launcher_initialized(success: bool, info: Dictionary)
+signal device_info_updated(info: Dictionary)
+signal version_manifest_updated(versions: Array)
+signal installed_versions_updated(installed_ids: Array)
+signal version_selected(version_id: String)
+signal installation_progress_updated(progress: Dictionary)
+signal java_runtimes_updated(runtimes: Array)
+signal java_runtime_selected(runtime_id: String)
+signal account_updated(account: Dictionary)
+signal account_logged_out()
+signal launch_state_changed(state: String, details: String)
+signal download_queue_updated(tasks: Array)
+signal mods_updated(mods: Array)
+signal packs_updated(pack_type: String, packs: Array)
+signal settings_changed(category: String)
+signal log_entry_added(line: String)
+signal error_reported(error_data: Dictionary)

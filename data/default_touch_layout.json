@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "sensitivity": 1.0,
+  "global_opacity": 0.72,
+  "buttons": [
+    { "id": "dpad_up", "label": "W", "x_norm": 0.12, "y_norm": 0.62, "size": 64, "keycode": 87 },
+    { "id": "dpad_down", "label": "S", "x_norm": 0.12, "y_norm": 0.82, "size": 64, "keycode": 83 },
+    { "id": "dpad_left", "label": "A", "x_norm": 0.06, "y_norm": 0.72, "size": 64, "keycode": 65 },
+    { "id": "dpad_right", "label": "D", "x_norm": 0.18, "y_norm": 0.72, "size": 64, "keycode": 68 },
+    { "id": "jump", "label": "JUMP", "x_norm": 0.88, "y_norm": 0.78, "size": 78, "keycode": 32 },
+    { "id": "sneak", "label": "SHIFT", "x_norm": 0.78, "y_norm": 0.84, "size": 62, "keycode": 340 },
+    { "id": "attack", "label": "ATK", "x_norm": 0.86, "y_norm": 0.58, "size": 72, "keycode": -1 },
+    { "id": "use", "label": "USE", "x_norm": 0.75, "y_norm": 0.62, "size": 68, "keycode": -2 },
+    { "id": "inv", "label": "INV", "x_norm": 0.50, "y_norm": 0.88, "size": 56, "keycode": 69 },
+    { "id": "esc", "label": "ESC", "x_norm": 0.94, "y_norm": 0.10, "size": 52, "keycode": 256 }
+  ]
+}
